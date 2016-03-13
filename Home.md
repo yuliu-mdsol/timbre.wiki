@@ -1,1 +1,1 @@
-[PostgresqlDB appender]
+[PostgresqlDB appender](postgresqldb-appender)
